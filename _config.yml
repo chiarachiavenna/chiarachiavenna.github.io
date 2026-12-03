@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Chiara Chiavenna"
 title_separator          : "-"
 name                     : &name "Chiara"
-description              : &description "personal description"
+description              : &description "Chiara Chiavenna researches population health, social statistics, health inequalities and health services."
 url                      : https://chiarachiavenna.github.io
 baseurl                  : ""
 repository               : "chiarachiavenna.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Chiara Chiavenna"
   avatar           : "foto bocconi.jpg"
-  bio              : "Senior Postdoctoral Researcher"
+  bio              : "Researcher in Social Statistics"
   location         : "Milan, Italy"
-  employer         :
+  employer         : "University of Milano-Bicocca"
   pubmed           : #
   googlescholar    : "https://scholar.google.com/citations?user=xMxQqhIAAAAJ&hl=en"
-  email            :
+  email            : "chiara.chiavenna@unimib.it"
   researchgate     : 
   uri              :
   bitbucket        :
@@ -96,20 +96,20 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "/chiarachiavenna"
+  github           : "chiarachiavenna"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "/in/chiara-chiavenna/"
-  orcid            : #
+  linkedin         : "chiara-chiavenna/"
+  orcid            : "https://orcid.org/0000-0003-0761-5633"
   pinterest        :
   soundcloud       :
   stackoverflow    : #
   steam            :
   tumblr           :
-  twitter          : "/chiarenna"
+  twitter          : "chiarenna"
   vine             :
   weibo            :
   xing             :

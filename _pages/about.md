@@ -7,8 +7,12 @@ redirect_from:
 
 Welcome to my webpage!
 
-I am currently a senior postdoctoral scientist at Bocconi University in Alessia Melegaro's group, affiliated with the Covid Crisis Lab and the Dondena Research Centre.
-Before joining Bocconi in 2021, I earned my **PhD** from the **University of Cambridge** (2020) and completed a year-long project at the UK Health Security Agency.
-Earlier in my academic journey, I obtained a degree in Statistics (2012) and a Master's in Biostatistics (2015) from the University of Milano-Bicocca, and I did an internship at the Karolinska Institute to work on a Master’s thesis project.
+I am a **Researcher in Social Statistics** at the Department of Statistics and Quantitative Methods (DISMEQ), University of Milano-Bicocca.
 
-My research centers on **statistical methods** designed to draw inferences from **observational health data**, primarily within the domain of **infectious disease** research. The projects I undertake are always motivated by public health questions, addressing issues such as quantifying disease burden, assessing health policies, and exploring sociodemographic factors.
+My research lies at the intersection of **population health, social statistics and health services research**. I use quantitative methods to investigate health inequalities, preventive health behaviours, healthcare access and utilisation, and the impact of health policies.
+
+My methodological interests include the analysis of administrative and longitudinal health data, causal inference and policy evaluation. Across my research, I aim to generate evidence that informs public health policy and the organisation of healthcare services.
+
+Before joining Milano-Bicocca in September 2026, I was a senior postdoctoral researcher at Bocconi University, affiliated with the Dondena Centre for Research on Social Dynamics and Public Policy and the COVID Crisis Lab. I previously worked as a trial statistician at Public Health England.
+
+I hold a **PhD from the University of Cambridge** (2020) and a Master's degree in Biostatistics from the University of Milano-Bicocca (2015).

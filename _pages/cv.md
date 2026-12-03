@@ -10,12 +10,14 @@ redirect_from:
 
 ## Current research positions
 
-* July 2024 - present: **Senior postdoctoral scientist**   
-[DONDENA](https://dondena.unibocconi.eu/) Centre for Research on Social Dynamics and Public Policy, Bocconi University   
-[Covid Crisis Lab](https://covidcrisislab.unibocconi.eu/people/) - Laboratory for Coronavirus Crisis Research, Bocconi University   
-
+* September 2026 - present: **Researcher in Social Statistics**   
+Department of Statistics and Quantitative Methods (DISMEQ), University of Milano-Bicocca
 
 ## Past research positions
+
+* July 2024 - August 2026: **Senior postdoctoral scientist**   
+[DONDENA](https://dondena.unibocconi.eu/) Centre for Research on Social Dynamics and Public Policy, Bocconi University   
+[Covid Crisis Lab](https://covidcrisislab.unibocconi.eu/people/) - Laboratory for Coronavirus Crisis Research, Bocconi University
 
 * July 2021 - June 2024: **Postdoctoral scientist**   
 DONDENA Centre for Research on Social Dynamics and Public Policy, Bocconi University   
